@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "default-react-extension",
+  "version": "0.0.0",
+  "description": "Default React Extension",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Default React Extension"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
