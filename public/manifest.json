@@ -1,11 +1,14 @@
 {
   "manifest_version": 3,
-  "name": "default-react-extension",
+  "name": "chrome-extension-with-react-starter",
   "version": "0.0.0",
-  "description": "Default React Extension",
+  "description": "Chrome Extension with React",
+  "permissions": [
+    "tabs",
+    "windows"
+  ],
   "action": {
-    "default_popup": "index.html",
-    "default_title": "Default React Extension"
+    "default_title": "Chrome Extension with React"
   },
   "background": {
     "service_worker": "background.js"
